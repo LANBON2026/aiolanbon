@@ -52,6 +52,6 @@ __all__ = [
     "parse_mdns_txt",
 ]
 
-__version__ = "0.2.0"
+__version__ = "0.2.2"
 
 LoipClient = LanbonClient

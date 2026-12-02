@@ -10,7 +10,7 @@ Use Python 3.11 or later:
 python -m pip install aiolanbon==0.2.2
 ```
 
-Version 0.2.2 corrects package documentation only. Its Python runtime files are identical to 0.2.1, which added IPv6-safe HTTP and WebSocket URLs. LOIP API compatibility is unchanged. Version 0.1.0 used the legacy Mesh API; it is not the client for this LOIP guide.
+Version 0.2.2 corrects package documentation only. It also corrects the module version attribute to 0.2.2. Runtime behavior is unchanged from 0.2.1, which added IPv6-safe HTTP and WebSocket URLs. LOIP API compatibility is unchanged. Version 0.1.0 used the legacy Mesh API; it is not the client for this LOIP guide.
 
 The package currently retains the **Beta** development-status classifier. This describes the Python library's maturity; it is not a release-candidate suffix or a claim that every panel model has been physically verified. The protocol version and advertised gateway capabilities determine API compatibility. Do not infer support for a product from a generic protocol component type alone.
 
@@ -54,4 +54,4 @@ if __name__ == "__main__":
 - mDNS: `_lanbon._tcp`. The token is not read from TXT records.
 - Read `/devices` for actual device/component IDs, commands, constraints and state. A successful command must be followed by state verification.
 
-[Official product compatibility and customer setup guides](https://www.lanbon.com/en/developers/open-integration) · [Published LOIP/MQTT protocol documents](https://github.com/LANBON2026/loip-protocol/releases/tag/v1.0.1)
+[Official product compatibility and customer setup guides](https://www.lanbon.com/en/developers/open-integration) 路 [Published LOIP/MQTT protocol documents](https://github.com/LANBON2026/loip-protocol/releases/tag/v1.0.1)
